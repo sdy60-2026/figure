@@ -1,4 +1,3 @@
-
 ---
 author: vpetraki
 title: Η αλληλεπίδραση με ψηφιακές εφαρμογές μέσω smartphone
