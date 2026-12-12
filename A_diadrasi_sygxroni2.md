@@ -1,4 +1,3 @@
-
 ---
 author: vpetraki
 title: Η αλληλεπίδραση με φορετές συσκευές μέσω smartwatch
